@@ -1,0 +1,18 @@
+# Geheimen
+.env
+.env.*
+!.env.example
+*.key
+.claude/settings.local.json
+# Build en afhankelijkheden
+node_modules/
+dist/
+dist-site/
+*.tsbuildinfo
+# Netwerkcache van collect_evidence.py
+.cache/
+# Python
+__pycache__/
+*.pyc
+*.bak
+Thumbs.db

@@ -1,0 +1,144 @@
+{
+  "description": "Handmatige veldwaarnemingen (luchtfoto's, bezoeken, documenten) per centrale. Dit bestand wordt met de hand bijgehouden, niet gegenereerd. Waarnemingen zijn bewijs naast evidence-de.json: tests controleren dat dataset én fysische berekening ermee kloppen, en de 3D-generator gebruikt ze als grens. Een bereik [min, max] drukt de meetonzekerheid uit.",
+  "observations": [
+    {
+      "id": "obs-korbach-luchtfoto-2026-11-30",
+      "plantId": "de-korbach-industrieheizkraftwerk-korba",
+      "date": "2026-11-30",
+      "method": "luchtfoto",
+      "source": "Schuine luchtfoto van het IHKW Korbach (Continental-terrein), aangeleverd door de gebruiker",
+      "reportedBy": "gebruiker",
+      "findings": [
+        "Eén ketelhuis met één rookgasreinigingsstraat en één schoorsteen: 1 verbrandingslijn.",
+        "Eén A-frame-luchtcondensor tussen ketelhuis en schoorsteen: verhoogde bak op een open stalen tafel, rondom dichte windwanden, open bovenzijde.",
+        "Eén stoomverdeelleiding over de nok, aan weerszijden geribde bundelvlakken: 1 straat.",
+        "Met de schoorsteen (63 m volgens Wikipedia) als schaal: windwanden ≈ 9 m hoog (tot aan de nok), stalen tafel ≈ 5–7 m, grondvlak ≈ 13 × 15–18 m, dus 1–2 cellen."
+      ],
+      "incinerationLines": 1,
+      "cooling": {
+        "system": "acc_aframe",
+        "acc": {
+          "streets": 1,
+          "cells": [
+            1,
+            2
+          ],
+          "tableHeightM": [
+            5,
+            7
+          ],
+          "windwallsToApex": true
+        }
+      },
+      "confidence": "hoog"
+    },
+    {
+      "id": "obs-korbach-satelliet-2026-11-30",
+      "plantId": "de-korbach-industrieheizkraftwerk-korba",
+      "date": "2026-11-30",
+      "method": "satelliet",
+      "source": "Esri World Imagery, uitsnede 8.8640–8.8730 O / 51.2810–51.2870 N",
+      "reportedBy": "Claude (controle van de luchtfoto)",
+      "findings": [
+        "Ketelhuis met schoorsteen op ≈ 51.2840 N, 8.8684 O: ten noorden het schakelstation, ten westen het spoor, ten oosten de Continental-fabriekshallen — dezelfde situatie als op de luchtfoto.",
+        "De oude dataset-coördinaat (51.2817, 8.8789) ligt ruim 700 m oostelijk in de fabriekshallen; de Wikipedia-coördinaat (51.2841, 8.8686) klopt."
+      ],
+      "location": {
+        "lat": 51.284,
+        "lon": 8.8684,
+        "toleranceM": 150
+      },
+      "confidence": "hoog"
+    },
+    {
+      "id": "obs-ruedersdorf-satelliet-2026-11-30",
+      "plantId": "de-ruedersdorf-bei-berlin-ebs-heizkraftwerk-ruedersdorf",
+      "date": "2026-11-30",
+      "method": "satelliet",
+      "source": "Esri World Imagery rond 52.4905 N, 13.8301 O",
+      "reportedBy": "Claude (op verzoek van de gebruiker: controle open liggingen)",
+      "confidence": "hoog",
+      "findings": [
+        "Ketelhuis met blauw dak, rookgasreiniging en schoorsteenschaduw direct ten westen van het CEMEX-cementwerk, op ≈ 52.4905 N, 13.8301 O (≈ 60 m van de Wikipedia-coördinaat).",
+        "De oude dataset-coördinaat (52.4783, 13.8031) ligt 2,3 km zuidwestelijk midden in de kalksteengroeve: daar staat geen installatie."
+      ],
+      "location": {
+        "lat": 52.4905,
+        "lon": 13.8301,
+        "toleranceM": 200
+      }
+    },
+    {
+      "id": "obs-witzenhausen-satelliet-2026-11-30",
+      "plantId": "de-witzenhausen-ebs-kraftwerk-witzenhausen",
+      "date": "2026-11-30",
+      "method": "satelliet",
+      "source": "Esri World Imagery rond 51.3188 N, 9.8492 O",
+      "reportedBy": "Claude (op verzoek van de gebruiker: controle open liggingen)",
+      "confidence": "hoog",
+      "findings": [
+        "De Wikipedia-coördinaat valt in de papierfabriek in het dal ten zuiden van Witzenhausen (lange machinehallen, houtopslag); het energieblok met hoge bouw staat op ≈ 51.3188 N, 9.8492 O.",
+        "De oude dataset-coördinaat (51.3458, 9.8406) ligt 3,1 km noordelijk in akkers aan de Werra, buiten de stad: daar staat geen installatie."
+      ],
+      "location": {
+        "lat": 51.3188,
+        "lon": 9.8492,
+        "toleranceM": 200
+      }
+    },
+    {
+      "id": "obs-hamm-satelliet-2026-11-30",
+      "plantId": "de-hamm-muellverbrennungsanlage-hamm",
+      "date": "2026-11-30",
+      "method": "satelliet",
+      "source": "Esri World Imagery rond 51.6806 N, 7.7444 O",
+      "reportedBy": "Claude (op verzoek van de gebruiker: controle open liggingen)",
+      "confidence": "hoog",
+      "findings": [
+        "Complete afvalverbrandingsinstallatie (schoorsteen met lange schaduw, ketelhuis, bunker, slakkenterrein, bezinktanks) aan de Lippe op ≈ 51.6806 N, 7.7444 O — exact de Wikipedia-coördinaat.",
+        "De oude dataset-coördinaat (51.6858, 7.9172) ligt 12 km oostelijk op de rand van een akker en bos: daar staat geen installatie."
+      ],
+      "location": {
+        "lat": 51.6806,
+        "lon": 7.7444,
+        "toleranceM": 200
+      }
+    },
+    {
+      "id": "obs-leuna-satelliet-2026-11-30",
+      "plantId": "de-leuna-trea-leuna",
+      "date": "2026-11-30",
+      "method": "satelliet",
+      "source": "Esri World Imagery rond 51.3248 N, 11.9962 O",
+      "reportedBy": "Claude (op verzoek van de gebruiker: controle open liggingen)",
+      "confidence": "hoog",
+      "findings": [
+        "Afvalverbranding met twee parallelle ketel- en rookgasstraten, lange bunker-/storthal met lichtstraten en opslag van gewikkelde afvalbalen, aan de westrand van het chemiepark op ≈ 51.3248 N, 11.9962 O (≈ 190 m oostelijk van de Wikipedia-coördinaat, die op het lege kavel ernaast valt). Twee lijnen past bij TREA Leuna.",
+        "De oude dataset-coördinaat (51.3092, 12.0089) ligt 2 km zuidoostelijk tussen leidingbruggen en spoor in het chemiepark: geen bunker, ketelhuis of schoorsteen van een afvalcentrale zichtbaar."
+      ],
+      "location": {
+        "lat": 51.3248,
+        "lon": 11.9962,
+        "toleranceM": 300
+      }
+    },
+    {
+      "id": "obs-neustadt-satelliet-2026-11-30",
+      "plantId": "de-neustadt-in-holstein-muellheizkraftwerk-neustadt-i",
+      "date": "2026-11-30",
+      "method": "satelliet",
+      "source": "Esri World Imagery rond 54.0962 N, 10.7939 O",
+      "reportedBy": "Claude (op verzoek van de gebruiker: controle open liggingen)",
+      "confidence": "middel",
+      "findings": [
+        "Compact industrieel complex met hoge bouw (vermoedelijk ketelhuis) en rond element op het dak in het bedrijventerrein ten zuidwesten van het centrum, op ≈ 54.0962 N, 10.7939 O — vrijwel exact de Wikipedia-coördinaat. Op deze resolutie is het type installatie niet eenduidig te bevestigen.",
+        "De oude dataset-coördinaat (54.1139, 10.8031) ligt 2 km noordelijk in het water van het Neustädter Binnenwasser: die is zeker fout."
+      ],
+      "location": {
+        "lat": 54.0962,
+        "lon": 10.7939,
+        "toleranceM": 200
+      }
+    }
+  ]
+}
