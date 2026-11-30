@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Single-page React app: an interactive map of German waste-to-energy plants (MHKW / MVA / EBS / AVA, ~107 plants across all 16 Bundesländer) plus a parametric 3D "plant builder" in which each plant's site is assembled from modular components (A-frame air-cooled condensers, boiler houses, chimneys, custom ducts, etc.). UI text, code comments and test names are in **Dutch**; keep new UI strings and comments in Dutch for consistency.
 
-Stack: Vite 6 + React 18 + TypeScript (strict), Tailwind v4 (via `@tailwindcss/vite`), zustand, maplibre-gl, three.js via @react-three/fiber + drei, vitest. Not a git repository.
+Stack: Vite 6 + React 18 + TypeScript (strict), Tailwind v4 (via `@tailwindcss/vite`), zustand, maplibre-gl, three.js via @react-three/fiber + drei, vitest. Git repository, remote https://github.com/MeindertvV/energiecentrales (public, branch `main`); `.gitignore` excludes `node_modules`, `dist*`, `.cache/` and `.env*`.
 
 ## Commands
 
